@@ -1,0 +1,36 @@
+ts4-allocator-trace-v1
+name phase-shifted-sample-trace
+description Small replay trace that phases metadata kinds through shared 80/96/128-byte classes.
+active_ticks 6
+total_ticks 10
+empty_run_quiescent_ticks 2
+type 0 Reaction80A 73
+type 1 Reaction80B 78
+type 2 Promise96A 81
+type 3 Promise96B 88
+type 4 Context128A 113
+type 5 Context128B 121
+alloc 0 1 0
+alloc 0 2 2
+alloc 0 3 4
+alloc 1 4 0
+alloc 1 5 2
+alloc 1 6 4
+free 2 1
+free 2 2
+free 2 3
+free 3 4
+free 3 5
+free 3 6
+alloc 4 7 1
+alloc 4 8 3
+alloc 4 9 5
+alloc 5 10 1
+alloc 5 11 3
+alloc 5 12 5
+free 6 7
+free 6 8
+free 6 9
+free 7 10
+free 7 11
+free 7 12

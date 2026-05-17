@@ -1,0 +1,27 @@
+references:
+  callee => function
+  Service => function
+  alias => function
+  service => object
+  callee => function
+call-target-evidence:
+  callee => exact-local callee
+  Service => exact-local Service
+  alias => exact-local callee
+  service.ping => receiver Service.ping class-method
+  callee => exact-local callee
+specialization-evidence:
+  callee => ObjectFamily(Callable)
+  Service => ObjectFamily(Callable)
+  new Service() => HeapObject
+  alias => ObjectFamily(Callable)
+  service => HeapObject
+  service.ping => ObjectFamily(Callable)
+  callee => ObjectFamily(Callable)
+  true => NonNull
+  { ready: true } => ObjectFamily(Object)
+  1 => I32Constant(1)
+  [1] => ObjectFamily(Array)
+  1 => I32Constant(1)
+  () => 1 => ObjectFamily(Callable)
+  9 => I32Constant(9)

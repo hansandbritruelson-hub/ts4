@@ -1,0 +1,20 @@
+project_graph_ambient_diagnostics:
+  2:13
+  4:23
+types_root_import_equals_diagnostics:
+  2:28
+  3:28
+  4:22
+multi_file_ambient_mapped_diagnostics:
+  ok
+types_root_external_module_generic_diagnostics:
+  5:22
+project_graph_namespace_generic_diagnostics:
+  2:27
+  3:28
+types_root_merged_overload_diagnostics:
+  4:14
+  5:22
+types_root_external_module_distributive_union_diagnostics:
+  3:26
+  4:25

@@ -1,0 +1,27 @@
+references:
+  key => string | number
+  record => object | null
+  key => string
+  record => object
+  key => string | number
+  record => object | null
+  record => object | null
+  typedKey => number
+  ch => string | number
+  text => string | null
+  ch => string
+  text => string
+  ch => string | number
+  text => string | null
+specialization-evidence:
+  key => NonNull
+  key => NonNull
+  record => HeapObject
+  key => NonNull
+  typedKey => NonNull
+  ch => NonNull
+  ch => NonNull
+  text => NonNull
+  ch => NonNull
+diagnostics:
+  record => iteration value type `string` is not assignable to declared type `number`

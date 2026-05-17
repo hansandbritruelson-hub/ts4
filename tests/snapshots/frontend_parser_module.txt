@@ -1,0 +1,106 @@
+Module
+  ImportDeclaration
+    ImportKeyword "import"
+    WhiteSpace " "
+    TypeKeyword "type"
+    ImportClause
+      BindingIdentifier
+        WhiteSpace " "
+        Identifier "Foo"
+      Comma ","
+      ImportSpecifierList
+        WhiteSpace " "
+        LBrace "{"
+        ImportSpecifier
+          WhiteSpace " "
+          TypeKeyword "type"
+          BindingIdentifier
+            WhiteSpace " "
+            Identifier "Bar"
+          WhiteSpace " "
+          AsKeyword "as"
+          BindingIdentifier
+            WhiteSpace " "
+            Identifier "Baz"
+        Comma ","
+        ImportSpecifier
+          BindingIdentifier
+            WhiteSpace " "
+            Identifier "Quux"
+        WhiteSpace " "
+        RBrace "}"
+    WhiteSpace " "
+    FromKeyword "from"
+    WhiteSpace " "
+    StringLiteral "\"pkg\""
+    Semicolon ";"
+  NamespaceDeclaration
+    LineTerminator "\n"
+    DeclareKeyword "declare"
+    WhiteSpace " "
+    ModuleKeyword "module"
+    WhiteSpace " "
+    StringLiteral "\"pkg\""
+    NamespaceBody
+      WhiteSpace " "
+      LBrace "{"
+      ExportDeclaration
+        LineTerminator "\n"
+        ExportKeyword "export"
+        InterfaceDeclaration
+          WhiteSpace " "
+          InterfaceKeyword "interface"
+          BindingIdentifier
+            WhiteSpace " "
+            Identifier "Service"
+          InterfaceBody
+            WhiteSpace " "
+            LBrace "{"
+            MethodSignature
+              WhiteSpace " "
+              Identifier "run"
+              ParameterList
+                LParen "("
+                RParen ")"
+              TypeAnnotation
+                Colon ":"
+                TypeReference
+                  QualifiedName
+                    BindingIdentifier
+                      WhiteSpace " "
+                      VoidKeyword "void"
+            Semicolon ";"
+            WhiteSpace " "
+            RBrace "}"
+      LineTerminator "\n"
+      RBrace "}"
+  ExportDeclaration
+    LineTerminator "\n"
+    ExportKeyword "export"
+    ImportEqualsDeclaration
+      WhiteSpace " "
+      ImportKeyword "import"
+      BindingIdentifier
+        WhiteSpace " "
+        Identifier "Alias"
+      WhiteSpace " "
+      Equals "="
+      QualifiedName
+        BindingIdentifier
+          WhiteSpace " "
+          Identifier "Namespace"
+        Dot "."
+        BindingIdentifier
+          Identifier "Inner"
+      Semicolon ";"
+  ExportAssignment
+    LineTerminator "\n"
+    ExportKeyword "export"
+    WhiteSpace " "
+    Equals "="
+    IdentifierExpression
+      WhiteSpace " "
+      Identifier "Alias"
+    Semicolon ";"
+  LineTerminator "\n"
+  EndOfFile ""

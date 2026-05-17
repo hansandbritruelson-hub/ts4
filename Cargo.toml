@@ -1,0 +1,200 @@
+[package]
+name = "ts4"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+flate2 = "1.1"
+idna = "1.0"
+libc = "0.2"
+libffi = "5.1"
+md5 = "0.7"
+object = { version = "0.36", features = ["write"] }
+pathdiff = "0.2"
+percent-encoding = "2.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha1 = "0.10"
+sha2 = "0.10"
+unicode-ident = "1.0"
+ureq = "2.10"
+url = "2.5"
+uuid = { version = "1.18", features = ["v4"] }
+
+[profile.test]
+debug = 0
+
+[[test]]
+name = "addon_abi"
+path = "tests/addon_abi.rs"
+
+[[test]]
+name = "gc_handle_scope"
+path = "tests/gc/handle_scope.rs"
+
+[[test]]
+name = "gc_tracing_descriptor"
+path = "tests/gc/tracing_descriptor.rs"
+
+[[test]]
+name = "gc_aot_stack_map_registry"
+path = "tests/gc/aot_stack_map_registry.rs"
+
+[[test]]
+name = "gc_write_barrier"
+path = "tests/gc/write_barrier.rs"
+
+[[test]]
+name = "gc_sweep"
+path = "tests/gc/sweep.rs"
+
+[[test]]
+name = "gc_controller"
+path = "tests/gc/controller.rs"
+
+[[test]]
+name = "gc_vthread_roots"
+path = "tests/gc/vthread_roots.rs"
+
+[[test]]
+name = "gc_weak_cleanup"
+path = "tests/gc/weak_cleanup.rs"
+
+[[test]]
+name = "weak_builtins"
+path = "tests/weak_builtins.rs"
+
+[[test]]
+name = "vthread_sync"
+path = "tests/vthread_sync.rs"
+
+[[test]]
+name = "vthread_diagnostics"
+path = "tests/vthread_diagnostics.rs"
+
+[[test]]
+name = "vthread_transfers"
+path = "tests/vthread_transfers.rs"
+
+[[test]]
+name = "vthread_interruption"
+path = "tests/vthread_interruption.rs"
+
+[[test]]
+name = "vthread_stress"
+path = "tests/vthread_stress.rs"
+
+[[test]]
+name = "compiler_ir"
+path = "tests/compiler_ir.rs"
+
+[[test]]
+name = "frontend_lexer"
+path = "tests/frontend_lexer.rs"
+
+[[test]]
+name = "frontend_parser"
+path = "tests/frontend_parser.rs"
+
+[[test]]
+name = "frontend_binder"
+path = "tests/frontend_binder.rs"
+
+[[test]]
+name = "frontend_checker"
+path = "tests/frontend_checker.rs"
+
+[[bin]]
+name = "ts4"
+path = "src/main.rs"
+test = false
+
+[[bin]]
+name = "handle-scope-proto"
+path = "benchmarks/gc/handle_scope_proto.rs"
+test = false
+
+[[bin]]
+name = "aot-stack-map-registry-proto"
+path = "benchmarks/gc/aot_stack_map_registry_proto.rs"
+test = false
+
+[[bin]]
+name = "arena-partition-bench"
+path = "benchmarks/allocator/arena_partition_bench.rs"
+
+[[bin]]
+name = "compiler-optimizer-bench"
+path = "benchmarks/compiler/optimizer_bench.rs"
+test = false
+
+[[bin]]
+name = "run-compiler-optimizer-benchmarks"
+path = "scripts/run-compiler-optimizer-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "mailbox-contention-bench"
+path = "benchmarks/vthread/mailbox_contention_bench.rs"
+test = false
+
+[[bin]]
+name = "write-barrier-proto"
+path = "benchmarks/gc/write_barrier_proto.rs"
+test = false
+
+[[bin]]
+name = "run-write-barrier-prototype"
+path = "scripts/run-write-barrier-prototype.rs"
+test = false
+
+[[bin]]
+name = "run-handle-scope-prototype"
+path = "scripts/run-handle-scope-prototype.rs"
+test = false
+
+[[bin]]
+name = "run-aot-stack-map-prototype"
+path = "scripts/run-aot-stack-map-prototype.rs"
+test = false
+
+[[bin]]
+name = "run-allocator-benchmarks"
+path = "scripts/run-allocator-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "run-vthread-mailbox-benchmarks"
+path = "scripts/run-vthread-mailbox-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "vthread-scaling-bench"
+path = "benchmarks/vthread/scaling_bench.rs"
+
+[[bin]]
+name = "run-vthread-scaling-benchmarks"
+path = "scripts/run-vthread-scaling-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "host-net-bench"
+path = "benchmarks/host/net_bench.rs"
+test = false
+
+[[bin]]
+name = "run-host-net-benchmarks"
+path = "scripts/run-host-net-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "run-runtime-comparison-benchmarks"
+path = "scripts/run-runtime-comparison-benchmarks.rs"
+test = false
+
+[[bin]]
+name = "validate-object-model-docs"
+path = "scripts/validate-object-model-docs.rs"
+test = false
+

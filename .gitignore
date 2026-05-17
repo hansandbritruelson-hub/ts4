@@ -1,0 +1,39 @@
+# Rust build artifacts
+/target/
+/Cargo.lock
+
+# IntelliJ / VS Code
+*.iml
+.idea/
+.vscode/
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Generated files
+**/Cargo.lock
+ts4
+benchmarks/runtime_compare/ts4_parallel_math
+benchmarks/runtime_compare/ts4_path_ops
+
+# Node/npm artifacts (if any tooling is used)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Local environment and tooling state
+.env
+.copilot-loop/
+
+# Workspace files
+*.code-workspace

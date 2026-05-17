@@ -1,0 +1,31 @@
+ts4-allocator-trace-v1
+name pinned-wrapper-sample-trace
+description Replay trace for two-page run reuse across pinned wrapper metadata kinds.
+active_ticks 7
+total_ticks 12
+empty_run_quiescent_ticks 3
+type 0 AddonSpan2176 2176
+type 1 AddonSpan2304 2304
+type 2 Inspector3488 3488
+type 3 Inspector3584 3584
+type 4 TlsState5632 5632
+alloc 0 1 0
+alloc 0 2 2
+alloc 0 3 4
+alloc 1 4 0
+alloc 1 5 2
+free 2 1
+free 2 2
+free 3 4
+free 3 5
+alloc 4 6 1
+alloc 4 7 3
+alloc 4 8 4
+alloc 5 9 1
+alloc 5 10 3
+free 6 3
+free 6 6
+free 6 7
+free 7 8
+free 7 9
+free 8 10

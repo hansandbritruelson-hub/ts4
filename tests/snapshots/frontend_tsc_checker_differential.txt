@@ -1,0 +1,23 @@
+call_argument_mismatch:
+  15:11
+  16:14
+  17:18
+generic_constraint:
+  4:6
+generic_shape_ok:
+  ok
+mapped_conditional_ok:
+  ok
+mapped_index_signature_and_required_modifiers_ok:
+  ok
+distributive_conditional_ok:
+  ok
+distributive_object_union_branch_property_diagnostics:
+  3:26
+  4:25
+generic_default_indexed_access_diagnostics:
+  6:22
+declaration_merged_callable_overloads:
+  10:7
+namespace_class_merge_diagnostics:
+  15:22

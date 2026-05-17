@@ -1,0 +1,23 @@
+references:
+  value => string | number | null
+  value => null
+  value => string | number
+  value => string
+  value => number
+  value => string | number
+  value => string
+specialization-evidence:
+  value === null => NonNull
+  "fallback" => NonNull
+  value = "fallback" => NonNull
+  value => NonNull
+  typeof value => NonNull
+  "string" => NonNull
+  typeof value === "string" => NonNull
+  value => NonNull
+  value => NonNull
+  value => NonNull
+  "fallback" => NonNull
+  value => NonNull
+diagnostics:
+  case null: value; break; => switch case is unreachable in this flow

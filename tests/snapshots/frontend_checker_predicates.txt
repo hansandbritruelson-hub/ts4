@@ -1,0 +1,26 @@
+references:
+  value => unknown
+  value => string | null | undefined
+  isString => function
+  value => string | number | null | undefined
+  value => string
+  value => number | null | undefined
+  assertPresent => function
+  value => string | number | null | undefined
+  value => string | number
+call-target-evidence:
+  isString => exact-local isString
+  assertPresent => exact-local assertPresent
+specialization-evidence:
+  typeof value => NonNull
+  "string" => NonNull
+  typeof value === "string" => NonNull
+  value == null => NonNull
+  1 => I32Constant(1)
+  isString => ObjectFamily(Callable)
+  isString(value) => NonNull
+  value => NonNull
+  assertPresent => ObjectFamily(Callable)
+  value => NonNull
+diagnostics:
+  value => argument 1 type `string | number | null | undefined` is not assignable to parameter type `string | null | undefined`

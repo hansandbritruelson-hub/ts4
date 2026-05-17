@@ -1,0 +1,144 @@
+Script
+  ForOfStatement
+    ForKeyword "for"
+    WhiteSpace " "
+    LParen "("
+    ConstKeyword "const"
+    VariableDeclarationList
+      VariableDeclaration
+        ObjectBindingPattern
+          WhiteSpace " "
+          LBrace "{"
+          BindingProperty
+            WhiteSpace " "
+            Identifier "name"
+          Comma ","
+          BindingProperty
+            WhiteSpace " "
+            Identifier "coords"
+            Colon ":"
+            BindingElement
+              ArrayBindingPattern
+                WhiteSpace " "
+                LBracket "["
+                BindingElement
+                  BindingIdentifier
+                    Identifier "x"
+                Comma ","
+                BindingElement
+                  BindingIdentifier
+                    WhiteSpace " "
+                    Identifier "y"
+                  WhiteSpace " "
+                  Equals "="
+                  LiteralExpression
+                    WhiteSpace " "
+                    NumericLiteral "1"
+                RBracket "]"
+          WhiteSpace " "
+          RBrace "}"
+    WhiteSpace " "
+    OfKeyword "of"
+    IdentifierExpression
+      WhiteSpace " "
+      Identifier "items"
+    RParen ")"
+    BlockStatement
+      WhiteSpace " "
+      LBrace "{"
+      SwitchStatement
+        LineTerminator "\n"
+        SwitchKeyword "switch"
+        WhiteSpace " "
+        LParen "("
+        IdentifierExpression
+          Identifier "name"
+        RParen ")"
+        WhiteSpace " "
+        LBrace "{"
+        CaseClause
+          LineTerminator "\n"
+          CaseKeyword "case"
+          LiteralExpression
+            WhiteSpace " "
+            StringLiteral "\"ready\""
+          Colon ":"
+          BreakStatement
+            LineTerminator "\n"
+            BreakKeyword "break"
+            Semicolon ";"
+        DefaultClause
+          LineTerminator "\n"
+          DefaultKeyword "default"
+          Colon ":"
+          ContinueStatement
+            LineTerminator "\n"
+            ContinueKeyword "continue"
+            Semicolon ";"
+        LineTerminator "\n"
+        RBrace "}"
+      LineTerminator "\n"
+      RBrace "}"
+  TryStatement
+    LineTerminator "\n"
+    TryKeyword "try"
+    BlockStatement
+      WhiteSpace " "
+      LBrace "{"
+      ThrowStatement
+        WhiteSpace " "
+        ThrowKeyword "throw"
+        IdentifierExpression
+          WhiteSpace " "
+          Identifier "err"
+        Semicolon ";"
+      WhiteSpace " "
+      RBrace "}"
+    CatchClause
+      WhiteSpace " "
+      CatchKeyword "catch"
+      WhiteSpace " "
+      LParen "("
+      ObjectBindingPattern
+        LBrace "{"
+        BindingProperty
+          WhiteSpace " "
+          Identifier "message"
+        WhiteSpace " "
+        RBrace "}"
+      RParen ")"
+      BlockStatement
+        WhiteSpace " "
+        LBrace "{"
+        ExpressionStatement
+          CallExpression
+            IdentifierExpression
+              WhiteSpace " "
+              Identifier "use"
+            ArgumentList
+              LParen "("
+              IdentifierExpression
+                Identifier "message"
+              RParen ")"
+          Semicolon ";"
+        WhiteSpace " "
+        RBrace "}"
+    FinallyClause
+      WhiteSpace " "
+      FinallyKeyword "finally"
+      BlockStatement
+        WhiteSpace " "
+        LBrace "{"
+        ExpressionStatement
+          CallExpression
+            IdentifierExpression
+              WhiteSpace " "
+              Identifier "cleanup"
+            ArgumentList
+              LParen "("
+              RParen ")"
+          Semicolon ";"
+        WhiteSpace " "
+        RBrace "}"
+  LineTerminator "\n"
+  EndOfFile ""

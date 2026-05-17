@@ -1,0 +1,119 @@
+Module
+  ExportDeclaration
+    Decorator
+      At "@"
+      IdentifierExpression
+        Identifier "sealed"
+    WhiteSpace " "
+    ExportKeyword "export"
+    ClassDeclaration
+      WhiteSpace " "
+      ClassKeyword "class"
+      BindingIdentifier
+        WhiteSpace " "
+        Identifier "Service"
+      ClassBody
+        WhiteSpace " "
+        LBrace "{"
+        MethodDeclaration
+          Decorator
+            LineTerminator "\n"
+            At "@"
+            IdentifierExpression
+              Identifier "memo"
+          WhiteSpace " "
+          Identifier "method"
+          ParameterList
+            LParen "("
+            Parameter
+              Decorator
+                At "@"
+                IdentifierExpression
+                  Identifier "inject"
+              BindingIdentifier
+                WhiteSpace " "
+                Identifier "value"
+              TypeAnnotation
+                Colon ":"
+                TypeReference
+                  QualifiedName
+                    BindingIdentifier
+                      WhiteSpace " "
+                      NumberKeyword "number"
+            RParen ")"
+          BlockStatement
+            WhiteSpace " "
+            LBrace "{"
+            ReturnStatement
+              WhiteSpace " "
+              ReturnKeyword "return"
+              JsxSelfClosingElement
+                WhiteSpace " "
+                LessThan "<"
+                Identifier "Box"
+                JsxAttribute
+                  WhiteSpace " "
+                  Identifier "value"
+                  Equals "="
+                  JsxExpression
+                    LBrace "{"
+                    IdentifierExpression
+                      Identifier "value"
+                    RBrace "}"
+                WhiteSpace " "
+                SlashGreaterThan "/>"
+              Semicolon ";"
+            WhiteSpace " "
+            RBrace "}"
+        LineTerminator "\n"
+        RBrace "}"
+  VariableStatement
+    LineTerminator "\n"
+    ConstKeyword "const"
+    VariableDeclarationList
+      VariableDeclaration
+        BindingIdentifier
+          WhiteSpace " "
+          Identifier "identity"
+        WhiteSpace " "
+        Equals "="
+        ArrowFunctionExpression
+          TypeParameterList
+            WhiteSpace " "
+            LessThan "<"
+            Identifier "T"
+            Comma ","
+            GreaterThan ">"
+          ParameterList
+            LParen "("
+            Parameter
+              BindingIdentifier
+                Identifier "value"
+              TypeAnnotation
+                Colon ":"
+                TypeReference
+                  QualifiedName
+                    BindingIdentifier
+                      WhiteSpace " "
+                      Identifier "T"
+            RParen ")"
+          WhiteSpace " "
+          Arrow "=>"
+          JsxSelfClosingElement
+            WhiteSpace " "
+            LessThan "<"
+            Identifier "Item"
+            JsxAttribute
+              WhiteSpace " "
+              Identifier "value"
+              Equals "="
+              JsxExpression
+                LBrace "{"
+                IdentifierExpression
+                  Identifier "value"
+                RBrace "}"
+            WhiteSpace " "
+            SlashGreaterThan "/>"
+    Semicolon ";"
+  LineTerminator "\n"
+  EndOfFile ""
